@@ -1,0 +1,24 @@
+[project]
+name = "projeto-ml"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "L34ndrinho",email = "leandrokgb@hotmail.com"}
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas (>=3.0.3,<4.0.0)",
+    "scikit-learn (>=1.8.0,<2.0.0)",
+    "streamlit (>=1.57.0,<2.0.0)",
+    "matplotlib (>=3.10.9,<4.0.0)"
+]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ipykernel (>=7.2.0,<8.0.0)"
+]
